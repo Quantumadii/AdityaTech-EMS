@@ -1,0 +1,6 @@
+.logo-circle { width: 45px; height: 45px; background: #0d6efd; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; }
+.hero-section { min-height: 80vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.emp-card { border: none; border-radius: 15px; transition: 0.3s; background: white; cursor: pointer; box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
+.emp-card:hover { transform: translateY(-5px); box-shadow: 0 12px 20px rgba(0,0,0,0.1); }
+.sidebar-panel { position: fixed; top: 0; right: 0; width: 400px; height: 100%; background: white; box-shadow: -10px 0 30px rgba(0,0,0,0.1); z-index: 2000; padding: 30px; overflow-y: auto; }
+.emp-img { width: 100px; height: 100px; border-radius: 50%; object-fit: cover; border: 3px solid #f8f9fa; }
